@@ -1,0 +1,6 @@
+{
+  "name": "UNIDENTIFIED",
+  "description": "UNIDENTIFIED — One App. Infinite Possibilities. Your World. Your Rules. Cross-platform digital super application ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
